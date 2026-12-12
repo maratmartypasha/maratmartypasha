@@ -24,7 +24,7 @@
 |---|---|---|
 | [**BackTrack**](https://github.com/maratmartypasha/backtrack-web) | Retro music streaming platform (80s–early 2000s) with search, playlists, favorites, and an admin panel. Live at [backtrack.cloud](https://backtrack.cloud) | PHP · MySQL · Flutter · Firebase |
 | [**Causal Churn Analysis**](https://github.com/maratmartypasha/business-data-analysis-causal-nest-scm-churn) | Causal discovery of telecom customer churn with Causal-Nest, plus intervention simulation and mediation analysis using a Structural Causal Model | Python · DoWhy GCM · Jupyter |
-| **StoryCanvas** | LLM-based RAG tool that generates user stories, HTML mockups, UML diagrams, and Gherkin test scenarios from project descriptions | LLM · RAG · MySQL |
+| [**StoryCanvas**](https://github.com/maratmartypasha/story-canvas-ai-documentation-generator) | LLM-based RAG tool that generates user stories, HTML mockups, UML diagrams, and Gherkin test scenarios from project descriptions | LLM · RAG · Django · React · PostgreSQL |
 | **Global Sustainable Energy Dashboard** | Three interactive dashboards on electricity access, renewable energy, and CO₂ emissions to support SDG 7 insights | Excel · Tableau |
 
 ### 📫 Let's Connect
